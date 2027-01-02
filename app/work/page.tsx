@@ -34,6 +34,14 @@ interface WorkItemData {
 
 const workItems: WorkItemData[] = [
   {
+    title: "receipty",
+    className: "md:col-span-3",
+    type: "template",
+    href: "https://github.com/ah100101/receipty",
+    imageUrl: "https://opengraph.githubassets.com/1/ah100101/receipty",
+    eventName: "Project",
+  },
+  {
     title: "hawley.tech",
     description: "The repository for this web app",
     className: "md:col-span-3",
